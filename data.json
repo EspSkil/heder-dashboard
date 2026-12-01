@@ -5,14 +5,14 @@
     "Average cost NOK": 33.858333333333334,
     "IPO reference NOK": 35,
     "Latest close NOK": null,
-    "Valuation price NOK": 35,
-    "Market value NOK": 420000,
-    "Unrealized P/L NOK": 13700,
+    "Valuation price NOK": 30,
+    "Market value NOK": 360000,
+    "Unrealized P/L NOK": -46300,
     "Realized P/L NOK": 0,
     "Dividends NOK": 0,
-    "Total P/L NOK": 13700,
+    "Total P/L NOK": -46300,
     "Total purchase outlay NOK": 406300,
-    "Total return on purchase outlay": 0.03371892690130446,
+    "Total return on purchase outlay": -0.11395520551316761,
     "Input errors": 0
   },
   "transactions": [
@@ -49,7 +49,7 @@
       "cashFlow": -60000
     }
   ],
-  "asOf": "01.12.2026 22:20",
+  "asOf": "01.12.2026 22:23",
   "quarter": "Q3 2026",
   "ipo": 35,
   "shares": 0,
