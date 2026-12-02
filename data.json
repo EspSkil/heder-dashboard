@@ -4,7 +4,7 @@
     "Remaining cost NOK": 406300,
     "Average cost NOK": 33.858333333333334,
     "IPO reference NOK": 35,
-    "Latest close NOK": null,
+    "Latest close NOK": 34,
     "Valuation price NOK": 30,
     "Market value NOK": 360000,
     "Unrealized P/L NOK": -46300,
@@ -49,7 +49,7 @@
       "cashFlow": -60000
     }
   ],
-  "asOf": "01.12.2026 22:23",
+  "asOf": "02.12.2026 18:43",
   "quarter": "Q3 2026",
   "ipo": 35,
   "shares": 0,
@@ -98,10 +98,31 @@
       "value": 2.5416999999999996
     }
   ],
-  "closePrice": null,
-  "previousClose": null,
-  "priceDate": "",
-  "priceHistory": [],
+  "closePrice": 28.5,
+  "previousClose": 30,
+  "priceDate": "2026-12-02",
+  "priceHistory": [
+    {
+      "date": "2026-11-26",
+      "value": 34
+    },
+    {
+      "date": "2026-11-27",
+      "value": 33.79
+    },
+    {
+      "date": "2026-11-30",
+      "value": 31.55
+    },
+    {
+      "date": "2026-12-01",
+      "value": 30
+    },
+    {
+      "date": "2026-12-02",
+      "value": 28.5
+    }
+  ],
   "bookEquityCurrent": null,
   "epsTTM": null,
   "quarterly": [
