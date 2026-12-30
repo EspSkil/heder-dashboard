@@ -292,7 +292,7 @@
   ],
   "currentValuation": {
     "label": "P/B pro forma",
-    "ratio": 0.8491877416007905,
+    "ratio": 0.8378419649915302,
     "equity": 708.4,
     "note": "Excludes Q4 result; IPO gross until net known; greenshoe unverified"
   },
@@ -301,15 +301,15 @@
     "Remaining cost NOK": 406300,
     "Average cost NOK": 33.858333333333334,
     "IPO reference NOK": 35,
-    "Latest close NOK": 29.19,
-    "Valuation price NOK": 29.19,
-    "Market value NOK": 350280,
-    "Unrealized P/L NOK": -56020,
+    "Latest close NOK": 28.8,
+    "Valuation price NOK": 28.8,
+    "Market value NOK": 345600,
+    "Unrealized P/L NOK": -60700,
     "Realized P/L NOK": 0,
     "Dividends NOK": 0,
-    "Total P/L NOK": -56020,
+    "Total P/L NOK": -60700,
     "Total purchase outlay NOK": 406300,
-    "Total return on purchase outlay": -0.13787841496431208,
+    "Total return on purchase outlay": -0.14939699729264092,
     "Input errors": 0
   },
   "transactions": [
@@ -346,7 +346,7 @@
       "cashFlow": -60000
     }
   ],
-  "asOf": "29.12.2026 17:12",
+  "asOf": "30.12.2026 17:11",
   "quarter": "Q3 2026",
   "ipo": 35,
   "shares": 0,
@@ -395,9 +395,9 @@
       "value": 2.5416999999999996
     }
   ],
-  "closePrice": 29.19,
-  "previousClose": 29.4,
-  "priceDate": "2026-12-29",
+  "closePrice": 28.8,
+  "previousClose": 29.19,
+  "priceDate": "2026-12-30",
   "priceHistory": [
     {
       "date": "2026-11-26",
@@ -508,6 +508,11 @@
       "date": "2026-12-29",
       "value": 29.19,
       "volume": 13036
+    },
+    {
+      "date": "2026-12-30",
+      "value": 28.8,
+      "volume": 42280
     }
   ],
   "bookEquityCurrent": null,
@@ -3392,7 +3397,7 @@
       ],
       [
         "Latest close NOK",
-        29.19,
+        28.8,
         "",
         "",
         "",
@@ -3432,7 +3437,7 @@
       ],
       [
         "Market cap MNOK",
-        601.5645961499999,
+        593.527248,
         "",
         "",
         "",
@@ -3492,7 +3497,7 @@
       ],
       [
         "Current P/B pro forma",
-        0.8491877416007905,
+        0.8378419649915302,
         "",
         "",
         "",
@@ -3512,7 +3517,7 @@
       ],
       [
         "Current P/B unadjusted Q3",
-        1.6784726455078125,
+        1.6560470089285715,
         "",
         "",
         "",
